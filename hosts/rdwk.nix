@@ -18,6 +18,7 @@ in
   environment.systemPackages = with pkgs; [
     openvpn
     glab
+    insomnia
   ];
 
   system = {

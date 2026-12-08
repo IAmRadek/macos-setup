@@ -51,7 +51,7 @@ in
         append = "town append";
         hack = "town hack";
         ts = "town switch";
-        dlog = "-c diff.external=difft log --ext-diff";
+        plog = ''!f() { b=$(git branch --show-current); p=$(git config "git-town-branch.$b.parent") || { echo "no Git Town parent for $b"; return 1; }; git log --oneline "$p..HEAD" "$@"; }; f'';        dlog = "-c diff.external=difft log --ext-diff";
         dshow = "-c diff.external=difft show --ext-diff";
         ddiff = "-c diff.external=difft diff";
         dl = "-c diff.external=difft log -p --ext-diff";

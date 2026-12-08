@@ -52,6 +52,7 @@ in
     wget
     nano
     watch
+    watchexec
     fzf
     tmux
     neovim
